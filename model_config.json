@@ -1,5 +1,5 @@
 {
-  "model_repo": "YOUR_HF_USERNAME/leaf-classifier",
+  "model_repo": "Tia-3575/leaf-classifier",
   "revision": "v1",
-  "space_repo": "YOUR_HF_USERNAME/leaf-checker"
+  "space_repo": "Tia-3575/leaf-checker"
 }
